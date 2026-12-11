@@ -1,0 +1,3 @@
+pluginManagement { repositories { google(); mavenCentral() } }
+rootProject.name = 'homework-pass-tv'
+include ':app'
