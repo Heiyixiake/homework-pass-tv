@@ -1,3 +1,5 @@
+[中文说明](README_CN.md)
+
 # HomeworkPass TV
 
 Pass a 5-question homework set to extend TV time. Offline US K-8 bank.
